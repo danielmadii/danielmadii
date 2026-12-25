@@ -30,10 +30,10 @@ AI agents for **support**, **lead qualification**, **bookings**, and **customer 
 
 | Project | What it does |
 |---|---|
-| [**AgentSecBench**](https://github.com/danielmadii/AgentSecBench) | Adversarial security benchmark for LLM agents. Runs 53 prompt injection, jailbreak, tool abuse and data exfiltration attacks against any model or HTTP endpoint, scores the replies, and gates CI with SARIF code scanning alerts. [Sample report](https://danielmadii.github.io/AgentSecBench/sample-report.html) |
-| [**tailwind-rtl-lint**](https://github.com/danielmadii/tailwind-rtl-lint) | Finds and fixes right-to-left layout bugs: physical Tailwind classes (`ml-4` → `ms-4`), physical CSS, and missing or untranslated Arabic, Hebrew and Persian locale keys. Zero config, with `--fix` and GitHub annotations. |
+| [**AgentSecBench**](https://github.com/danielmadii/AgentSecBench) | Adversarial security benchmark for LLM agents. Runs 53 prompt injection, jailbreak, tool abuse and data exfiltration attacks against any model or HTTP endpoint, plus native Arabic suites covering Gulf, Levantine and Egyptian dialects and Arabizi. Scores the replies and gates CI with SARIF code scanning alerts. [Sample report](https://danielmadii.github.io/AgentSecBench/sample-report.html) |
+| [**tailwind-rtl-lint**](https://github.com/danielmadii/tailwind-rtl-lint) | Finds and fixes right-to-left layout bugs: physical Tailwind classes (`ml-4` → `ms-4`), physical CSS, and missing or untranslated Arabic, Hebrew and Persian locale keys. CLI and ESLint plugin, with `--fix` and GitHub annotations. |
 
-Both are TypeScript with no runtime dependencies, tested on Node 22 and 24.
+Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Contributions welcome, especially attack suites in your language: see the [good first issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+repo%3Adanielmadii%2FAgentSecBench+repo%3Adanielmadii%2Ftailwind-rtl-lint).
 
 ---
 

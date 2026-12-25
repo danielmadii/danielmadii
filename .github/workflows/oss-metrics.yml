@@ -1,0 +1,22 @@
+name: OSS metrics
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # Results go to the run's summary page.
+      - run: node scripts/oss-metrics.mjs danielmadii metaempires
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
