@@ -5,23 +5,19 @@
 <br/>
 
 [![Hala AI](https://img.shields.io/badge/tryhala.ai-0d1f3c?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0Ij4KICA8cmVjdCB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjMGQxZjNjIi8+CiAgPHRleHQgeD0iMTIiIHk9IjE3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkg8L3RleHQ+Cjwvc3ZnPgo=&logoColor=white)](https://www.tryhala.ai)&nbsp;
-[![X](https://img.shields.io/badge/X-%230A0A0A.svg?style=flat-square&logo=x&logoColor=white)](https://x.com/danielmadii)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-%23121212.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/danielmadii)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3500&pause=1200&color=64748B&center=true&vCenter=true&width=520&lines=Building+Hala+AI+%E2%80%94+agents+for+real+operations;Chat.+Voice.+Automation.;Shipping+systems%2C+not+theory." />
+[![X](https://img.shields.io/badge/X-%230A0A0A.svg?style=flat-square&logo=x&logoColor=white)](https://x.com/danielmadii)
 
 </div>
-
-<br/>
 
 ---
 
 ### Currently
 
-- Working on [**Hala AI**](https://www.tryhala.ai): AI agents that answer business calls, WhatsApp, Instagram and website chats in Arabic dialects, English and French
-- Building open source tools for LLM agent security and right-to-left interfaces
+<!-- now:start -->
+<p>
+  <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai.svg" width="98.5%" alt="Hala AI (Founder): AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
+</p>
+<!-- now:end -->
 
 ---
 
