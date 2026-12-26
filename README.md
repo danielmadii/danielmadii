@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=40&desc=Founder%20%E2%80%A2%20Building%20Hala%20AI&descAlignY=62&descSize=16&fontSize=52" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=40&desc=Building%20Hala%20AI&descAlignY=62&descSize=16&fontSize=52" width="100%" />
 
 <br/>
 
@@ -15,9 +15,9 @@
 
 <!-- ventures:start -->
 <p>
-  <a href="https://www.metaempires.com"><img src="./profile/cards/metaempires.svg" width="98.5%" alt="MetaEmpires: AI products and business systems: automation, sales and order management, websites and apps" /></a>
-  <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai.svg" width="98.5%" alt="Hala AI: AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
-  <a href="https://venture-index-woad.vercel.app"><img src="./profile/cards/ventureindex.svg" width="98.5%" alt="VentureIndex: The index of internet businesses: verified revenue, growth, rankings and benchmarks" /></a>
+  <a href="https://www.metaempires.com"><img src="./profile/cards/metaempires-ff90698e.svg" width="98.5%" alt="MetaEmpires: AI products and business systems: automation, sales and order management, websites and apps" /></a>
+  <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai-68bc7914.svg" width="98.5%" alt="Hala AI: AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
+  <a href="https://venture-index-woad.vercel.app"><img src="./profile/cards/ventureindex-c900e2db.svg" width="98.5%" alt="VentureIndex: The index of internet businesses: verified revenue, growth, rankings and benchmarks" /></a>
 </p>
 <!-- ventures:end -->
 
@@ -27,8 +27,8 @@
 
 <!-- projects:start -->
 <p>
-  <a href="https://github.com/danielmadii/AgentSecBench"><img src="./profile/cards/agentsecbench.svg" width="49%" alt="AgentSecBench: Security benchmark for LLM agents, in English and Arabic" /></a>
-  <a href="https://github.com/danielmadii/tailwind-rtl-lint"><img src="./profile/cards/tailwind-rtl-lint.svg" width="49%" alt="tailwind-rtl-lint: Finds and fixes RTL layout bugs in Tailwind, CSS and locales" /></a>
+  <a href="https://github.com/danielmadii/AgentSecBench"><img src="./profile/cards/agentsecbench-212147be.svg" width="49%" alt="AgentSecBench: Security benchmark for LLM agents, in English and Arabic" /></a>
+  <a href="https://github.com/danielmadii/tailwind-rtl-lint"><img src="./profile/cards/tailwind-rtl-lint-1125b516.svg" width="49%" alt="tailwind-rtl-lint: Finds and fixes RTL layout bugs in Tailwind, CSS and locales" /></a>
 </p>
 <!-- projects:end -->
 

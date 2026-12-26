@@ -6,6 +6,8 @@ To add one, add a line to VENTURES or PROJECTS and run: python3 scripts/oss-card
 The blocks between the ventures:start/ventures:end and projects:start/projects:end markers
 are rewritten.
 """
+import glob
+import hashlib
 import os
 import re
 from html import escape
@@ -40,6 +42,15 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def save(name, svg):
+    """Writes the card under a content-hashed name, so GitHub's image cache never shows a stale one."""
+    path = f"profile/cards/{slug(name)}-{hashlib.sha1(svg.encode()).hexdigest()[:8]}.svg"
+    with open(path, "w") as f:
+        f.write(svg)
+    written.add(path)
+    return path
+
+
 def card(name, desc, w=W, role=None):
     limit = 66 if w == W else 140
     assert len(desc) <= limit, f"{name}: description is longer than {limit} characters"
@@ -66,19 +77,16 @@ text{{font-family:{SANS}}}
 
 
 os.makedirs("profile/cards", exist_ok=True)
+written = set()
 links = []
 for name, desc, url in PROJECTS:
-    path = f"profile/cards/{slug(name)}.svg"
-    with open(path, "w") as f:
-        f.write(card(name, desc))
+    path = save(name, card(name, desc))
     alt = escape(f"{name}: {desc}", quote=True)
     links.append(f'  <a href="{url}"><img src="./{path}" width="49%" alt="{alt}" /></a>')
 
 wide = []
 for name, role, desc, url in VENTURES:
-    path = f"profile/cards/{slug(name)}.svg"
-    with open(path, "w") as f:
-        f.write(card(name, desc, WIDE, role))
+    path = save(name, card(name, desc, WIDE, role))
     alt = escape(f"{name} ({role}): {desc}" if role else f"{name}: {desc}", quote=True)
     wide.append(f'  <a href="{url}"><img src="./{path}" width="98.5%" alt="{alt}" /></a>')
 blocks = {
@@ -92,4 +100,6 @@ for marker, block in blocks.items():
     readme, n = re.subn(pattern, lambda _: replacement, readme, flags=re.S)
     assert n == 1, f"README.md needs the {marker}:start / {marker}:end markers"
 open("README.md", "w").write(readme)
+for old in set(glob.glob("profile/cards/*.svg")) - written:
+    os.remove(old)
 print(f"wrote {len(VENTURES) + len(PROJECTS)} cards and the README blocks")
