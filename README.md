@@ -36,7 +36,7 @@
 ### Stack
 
 <p align="center">
-  <img src="./profile/stack.svg" width="100%" alt="TypeScript, JavaScript, HTML, CSS, Node.js, React, Next.js, Tailwind, Python, PHP, WordPress, MySQL, PostgreSQL, Supabase, Redis, MongoDB, Prisma, Docker, Kubernetes, AWS, GCP, Vercel, Cloudflare, Nginx, GitHub Actions, Vitest, npm, Linux, Bash, Git, GitHub, VS Code, Figma, Claude, Claude Code, Codex, T3 Chat, Gemini, Expo, Drizzle, React Query, Zod, ESLint, Prettier, PostCSS, shadcn/ui, Lucide, Framer Motion, Better Auth, Turbopack, WhatsApp" />
+  <img src="./profile/stack.svg" width="98.5%" alt="TypeScript, JavaScript, HTML, CSS, Node.js, React, Next.js, Tailwind, Python, PHP, WordPress, MySQL, PostgreSQL, Supabase, Redis, MongoDB, Prisma, Docker, Kubernetes, AWS, GCP, Vercel, Cloudflare, Nginx, GitHub Actions, Vitest, npm, Linux, Bash, Git, GitHub, VS Code, Figma, Claude, Claude Code, Codex, T3 Chat, Gemini, Expo, Drizzle, React Query, Zod, ESLint, Prettier, PostCSS, shadcn/ui, Lucide, Framer Motion, Better Auth, Turbopack, WhatsApp" />
 </p>
 
 ---
