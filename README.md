@@ -59,6 +59,17 @@ Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Cont
   <img src="https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=408AFF" alt="Zod" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ESLint-111827?style=flat-square&logo=eslint&logoColor=8080F2" alt="ESLint" />
+  <img src="https://img.shields.io/badge/Prettier-111827?style=flat-square&logo=prettier&logoColor=F7B93E" alt="Prettier" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-111827?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Lucide-111827?style=flat-square&logo=lucide&logoColor=F56565" alt="Lucide" />
+  <img src="https://img.shields.io/badge/Framer%20Motion-111827?style=flat-square&logo=framer&logoColor=0099FF" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/Better%20Auth-111827?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/Turbopack-111827?style=flat-square&logo=turbopack&logoColor=FF1E56" alt="Turbopack" />
+  <img src="https://img.shields.io/badge/WhatsApp%20API-111827?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp API" />
+</p>
+
 ---
 
 <div align="center">
