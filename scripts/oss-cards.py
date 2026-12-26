@@ -21,6 +21,7 @@ PROJECTS = [
 ]
 
 # (name, role or None, description, url): full-width cards under "Ventures", in this order.
+# A logo in profile/logos/<slug>.svg, if present, is drawn beside the name.
 VENTURES = [
     ("MetaEmpires", None,
      "AI products and business systems: automation, sales and order management, websites and apps",
@@ -51,6 +52,17 @@ def save(name, svg):
     return path
 
 
+def logo(name, x, y, size):
+    """The brand's SVG logo, nested at (x, y), or "" when there is none."""
+    path = f"profile/logos/{slug(name)}.svg"
+    if not os.path.exists(path):
+        return ""
+    src = re.sub(r"<\?xml.*?\?>|<!--.*?-->", "", open(path).read(), flags=re.S)
+    view = re.search(r'viewBox="([^"]+)"', src).group(1)
+    inner = src[src.index(">", src.index("<svg")) + 1 : src.rindex("</svg>")]
+    return f'<svg class="title" x="{x}" y="{y}" width="{size}" height="{size}" viewBox="{view}">{inner.strip()}</svg>'
+
+
 def card(name, desc, w=W, role=None):
     limit = 66 if w == W else 140
     assert len(desc) <= limit, f"{name}: description is longer than {limit} characters"
@@ -60,6 +72,8 @@ def card(name, desc, w=W, role=None):
         tag = (f'<rect class="role" x="{w - 22 - tw:.1f}" y="22" width="{tw:.1f}" height="24" rx="12" '
                f'fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/>'
                f'<text class="role" x="{w - 22 - tw / 2:.1f}" y="38.5" text-anchor="middle" fill="#79c0ff">{escape(role)}</text>')
+    mark = logo(name, 22, (H - 36) / 2, 36)
+    tx = 72 if mark else 22
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{H}" viewBox="0 0 {w} {H}">
 <style>
 text{{font-family:{SANS}}}
@@ -70,8 +84,9 @@ text{{font-family:{SANS}}}
 @media (prefers-reduced-motion:reduce){{text,rect{{animation:none}}}}
 </style>
 <rect x="0.5" y="0.5" width="{w - 1}" height="{H - 1}" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text class="title" x="22" y="40" fill="#e6edf3">{escape(name)}</text>
-<text class="desc" x="22" y="63" fill="#8b949e">{escape(desc)}</text>{tag}
+{mark}
+<text class="title" x="{tx}" y="40" fill="#e6edf3">{escape(name)}</text>
+<text class="desc" x="{tx}" y="63" fill="#8b949e">{escape(desc)}</text>{tag}
 </svg>
 """
 
