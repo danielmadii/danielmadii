@@ -40,7 +40,7 @@ Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Cont
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,python,php,mysql,postgres,redis,mongodb,docker,kubernetes,aws,gcp,cloudflare,nginx,linux,git,github,vscode,figma,tailwind,prisma&perline=8" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,react,nextjs,tailwind,python,php,wordpress,mysql,postgres,supabase,redis,mongodb,prisma,docker,kubernetes,aws,gcp,vercel,cloudflare,nginx,githubactions,vitest,npm,linux,bash,git,github,vscode,figma&perline=11" />
 </p>
 
 ---
