@@ -28,10 +28,12 @@ AI agents for **support**, **lead qualification**, **bookings**, and **customer 
 
 ### Open source
 
-<p align="center">
-  <a href="https://github.com/danielmadii/AgentSecBench"><img src="./profile/agentsecbench.svg" width="49%" alt="AgentSecBench: security benchmark for LLM agents. Running npx agentsecbench run --agent mock-medium prints a defense score of 54.2/100 with a per-category table." /></a>
-  <a href="https://github.com/danielmadii/tailwind-rtl-lint"><img src="./profile/tailwind-rtl-lint.svg" width="49%" alt="tailwind-rtl-lint: finds and fixes RTL layout bugs. Running npx tailwind-rtl-lint src reports ml-4 to ms-4 and four similar fixes, then --fix fixes all five." /></a>
+<!-- projects:start -->
+<p>
+  <a href="https://github.com/danielmadii/AgentSecBench"><img src="./profile/cards/agentsecbench.svg" width="49%" alt="AgentSecBench: Security benchmark for LLM agents, in English and Arabic" /></a>
+  <a href="https://github.com/danielmadii/tailwind-rtl-lint"><img src="./profile/cards/tailwind-rtl-lint.svg" width="49%" alt="tailwind-rtl-lint: Finds and fixes RTL layout bugs in Tailwind, CSS and locales" /></a>
 </p>
+<!-- projects:end -->
 
 Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Contributions welcome, especially attack suites in your language: see the [good first issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+repo%3Adanielmadii%2FAgentSecBench+repo%3Adanielmadii%2Ftailwind-rtl-lint).
 

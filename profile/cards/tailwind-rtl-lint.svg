@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="88" viewBox="0 0 520 88">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.title{font-size:19px;font-weight:600;animation:in .6s ease-out both}
+.desc{font-size:13px;animation:in .6s ease-out .15s both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){text{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="519" height="87" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text class="title" x="22" y="40" fill="#e6edf3">tailwind-rtl-lint</text>
+<text class="desc" x="22" y="63" fill="#8b949e">Finds and fixes RTL layout bugs in Tailwind, CSS and locales</text>
+</svg>
