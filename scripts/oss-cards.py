@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Builds the README cards in profile/cards/: one for what I'm working on (NOW) and one per
-open source project (PROJECTS), plus the README blocks that show them.
+"""Builds the README cards in profile/cards/: full-width cards for VENTURES and a two-column
+grid for open source PROJECTS, plus the README blocks that show them.
 
-To add a project, add a line to PROJECTS and run: python3 scripts/oss-cards.py
-The blocks between the now:start/now:end and projects:start/projects:end markers are rewritten.
+To add one, add a line to VENTURES or PROJECTS and run: python3 scripts/oss-cards.py
+The blocks between the ventures:start/ventures:end and projects:start/projects:end markers
+are rewritten.
 """
 import os
 import re
@@ -17,10 +18,18 @@ PROJECTS = [
      "https://github.com/danielmadii/tailwind-rtl-lint"),
 ]
 
-# (name, role, description, url): shown full width under "Currently".
-NOW = ("Hala AI", "Founder",
-       "AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French",
-       "https://www.tryhala.ai")
+# (name, role, description, url): full-width cards under "Ventures", in this order.
+VENTURES = [
+    ("MetaEmpires", "Founder",
+     "AI products and business systems: automation, sales and order management, websites and apps",
+     "https://www.metaempires.com"),
+    ("Hala AI", "Founder",
+     "AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French",
+     "https://www.tryhala.ai"),
+    ("VentureIndex", "Building",
+     "The index of internet businesses: verified revenue, growth, rankings and benchmarks",
+     "https://venture-index-woad.vercel.app"),
+]
 
 W, H = 520, 88
 WIDE = 1060
@@ -65,13 +74,15 @@ for name, desc, url in PROJECTS:
     alt = escape(f"{name}: {desc}", quote=True)
     links.append(f'  <a href="{url}"><img src="./{path}" width="49%" alt="{alt}" /></a>')
 
-name, role, desc, url = NOW
-path = f"profile/cards/{slug(name)}.svg"
-with open(path, "w") as f:
-    f.write(card(name, desc, WIDE, role))
-alt = escape(f"{name} ({role}): {desc}", quote=True)
+wide = []
+for name, role, desc, url in VENTURES:
+    path = f"profile/cards/{slug(name)}.svg"
+    with open(path, "w") as f:
+        f.write(card(name, desc, WIDE, role))
+    alt = escape(f"{name} ({role}): {desc}", quote=True)
+    wide.append(f'  <a href="{url}"><img src="./{path}" width="98.5%" alt="{alt}" /></a>')
 blocks = {
-    "now": f'<p>\n  <a href="{url}"><img src="./{path}" width="98.5%" alt="{alt}" /></a>\n</p>',
+    "ventures": "<p>\n" + "\n".join(wide) + "\n</p>",
     "projects": "<p>\n" + "\n".join(links) + "\n</p>",
 }
 readme = open("README.md").read()
@@ -81,4 +92,4 @@ for marker, block in blocks.items():
     readme, n = re.subn(pattern, lambda _: replacement, readme, flags=re.S)
     assert n == 1, f"README.md needs the {marker}:start / {marker}:end markers"
 open("README.md", "w").write(readme)
-print(f"wrote {len(PROJECTS) + 1} cards and the README blocks")
+print(f"wrote {len(VENTURES) + len(PROJECTS)} cards and the README blocks")

@@ -11,13 +11,15 @@
 
 ---
 
-### Currently
+### Ventures
 
-<!-- now:start -->
+<!-- ventures:start -->
 <p>
+  <a href="https://www.metaempires.com"><img src="./profile/cards/metaempires.svg" width="98.5%" alt="MetaEmpires (Founder): AI products and business systems: automation, sales and order management, websites and apps" /></a>
   <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai.svg" width="98.5%" alt="Hala AI (Founder): AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
+  <a href="https://venture-index-woad.vercel.app"><img src="./profile/cards/ventureindex.svg" width="98.5%" alt="VentureIndex (Building): The index of internet businesses: verified revenue, growth, rankings and benchmarks" /></a>
 </p>
-<!-- now:end -->
+<!-- ventures:end -->
 
 ---
 

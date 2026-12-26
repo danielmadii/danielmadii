@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="88" viewBox="0 0 1060 88">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.title{font-size:19px;font-weight:600;animation:in .6s ease-out both}
+.desc{font-size:13px;animation:in .6s ease-out .15s both}
+.role{font-size:12px;font-weight:600;animation:in .6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){text,rect{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="1059" height="87" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text class="title" x="22" y="40" fill="#e6edf3">MetaEmpires</text>
+<text class="desc" x="22" y="63" fill="#8b949e">AI products and business systems: automation, sales and order management, websites and apps</text><rect class="role" x="972.2" y="22" width="65.8" height="24" rx="12" fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/><text class="role" x="1005.1" y="38.5" text-anchor="middle" fill="#79c0ff">Founder</text>
+</svg>
