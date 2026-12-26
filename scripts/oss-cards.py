@@ -18,15 +18,15 @@ PROJECTS = [
      "https://github.com/danielmadii/tailwind-rtl-lint"),
 ]
 
-# (name, role, description, url): full-width cards under "Ventures", in this order.
+# (name, role or None, description, url): full-width cards under "Ventures", in this order.
 VENTURES = [
-    ("MetaEmpires", "Founder",
+    ("MetaEmpires", None,
      "AI products and business systems: automation, sales and order management, websites and apps",
      "https://www.metaempires.com"),
-    ("Hala AI", "Founder",
+    ("Hala AI", None,
      "AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French",
      "https://www.tryhala.ai"),
-    ("VentureIndex", "Building",
+    ("VentureIndex", None,
      "The index of internet businesses: verified revenue, growth, rankings and benchmarks",
      "https://venture-index-woad.vercel.app"),
 ]
@@ -79,7 +79,7 @@ for name, role, desc, url in VENTURES:
     path = f"profile/cards/{slug(name)}.svg"
     with open(path, "w") as f:
         f.write(card(name, desc, WIDE, role))
-    alt = escape(f"{name} ({role}): {desc}", quote=True)
+    alt = escape(f"{name} ({role}): {desc}" if role else f"{name}: {desc}", quote=True)
     wide.append(f'  <a href="{url}"><img src="./{path}" width="98.5%" alt="{alt}" /></a>')
 blocks = {
     "ventures": "<p>\n" + "\n".join(wide) + "\n</p>",

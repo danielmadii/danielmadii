@@ -9,5 +9,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 </style>
 <rect x="0.5" y="0.5" width="1059" height="87" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text class="title" x="22" y="40" fill="#e6edf3">Hala AI</text>
-<text class="desc" x="22" y="63" fill="#8b949e">AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French</text><rect class="role" x="972.2" y="22" width="65.8" height="24" rx="12" fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/><text class="role" x="1005.1" y="38.5" text-anchor="middle" fill="#79c0ff">Founder</text>
+<text class="desc" x="22" y="63" fill="#8b949e">AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French</text>
 </svg>
