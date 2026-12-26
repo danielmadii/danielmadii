@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=40&desc=Building%20Hala%20AI&descAlignY=62&descSize=16&fontSize=52" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=45&fontSize=52" width="100%" />
 
 <br/>
 
