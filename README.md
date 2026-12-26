@@ -41,33 +41,8 @@ Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Cont
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,html,css,nodejs,react,nextjs,tailwind,python,php,wordpress,mysql,postgres,supabase,redis,mongodb,prisma,docker,kubernetes,aws,gcp,vercel,cloudflare,nginx,githubactions,vitest,npm,linux,bash,git,github,vscode,figma&perline=11" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-111827?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
-  <img src="https://img.shields.io/badge/Claude%20Code-111827?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-111827?style=flat-square" alt="Codex" />
-  <img src="https://img.shields.io/badge/T3%20Chat-111827?style=flat-square" alt="T3 Chat" />
-  <img src="https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Expo-111827?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/React%20Native-111827?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Drizzle-111827?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle" />
-  <img src="https://img.shields.io/badge/React%20Query-111827?style=flat-square&logo=reactquery&logoColor=FF4154" alt="React Query" />
-  <img src="https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=408AFF" alt="Zod" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ESLint-111827?style=flat-square&logo=eslint&logoColor=8080F2" alt="ESLint" />
-  <img src="https://img.shields.io/badge/Prettier-111827?style=flat-square&logo=prettier&logoColor=F7B93E" alt="Prettier" />
-  <img src="https://img.shields.io/badge/shadcn%2Fui-111827?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-  <img src="https://img.shields.io/badge/Lucide-111827?style=flat-square&logo=lucide&logoColor=F56565" alt="Lucide" />
-  <img src="https://img.shields.io/badge/Framer%20Motion-111827?style=flat-square&logo=framer&logoColor=0099FF" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/Better%20Auth-111827?style=flat-square&logo=betterauth&logoColor=white" alt="Better Auth" />
-  <img src="https://img.shields.io/badge/Turbopack-111827?style=flat-square&logo=turbopack&logoColor=FF1E56" alt="Turbopack" />
-  <img src="https://img.shields.io/badge/WhatsApp%20API-111827?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp API" />
+  <br/>
+  <img src="./profile/stack-extra.svg" alt="Claude, Claude Code, Codex, T3 Chat, Gemini, Expo, Drizzle, React Query, Zod, ESLint, Prettier, shadcn/ui, Lucide, Framer Motion, Better Auth, Turbopack, WhatsApp" />
 </p>
 
 ---
