@@ -6,6 +6,7 @@ To add one, add a line to VENTURES or PROJECTS and run: python3 scripts/oss-card
 The blocks between the ventures:start/ventures:end and projects:start/projects:end markers
 are rewritten.
 """
+import base64
 import glob
 import hashlib
 import os
@@ -21,7 +22,7 @@ PROJECTS = [
 ]
 
 # (name, role or None, description, url): full-width cards under "Ventures", in this order.
-# A logo in profile/logos/<slug>.svg, if present, is drawn beside the name.
+# A logo in profile/logos/<slug>.png, if present, is drawn beside the name on a white tile.
 VENTURES = [
     ("MetaEmpires", None,
      "AI products and business systems: automation, sales and order management, websites and apps",
@@ -53,14 +54,17 @@ def save(name, svg):
 
 
 def logo(name, x, y, size):
-    """The brand's SVG logo, nested at (x, y), or "" when there is none."""
-    path = f"profile/logos/{slug(name)}.svg"
+    """The brand's PNG logo from profile/logos/<slug>.png on a white rounded tile, or ""."""
+    path = f"profile/logos/{slug(name)}.png"
     if not os.path.exists(path):
         return ""
-    src = re.sub(r"<\?xml.*?\?>|<!--.*?-->", "", open(path).read(), flags=re.S)
-    view = re.search(r'viewBox="([^"]+)"', src).group(1)
-    inner = src[src.index(">", src.index("<svg")) + 1 : src.rindex("</svg>")]
-    return f'<svg class="title" x="{x}" y="{y}" width="{size}" height="{size}" viewBox="{view}">{inner.strip()}</svg>'
+    data = base64.b64encode(open(path, "rb").read()).decode()
+    pad, inner = 4, size - 8
+    clip = f"clip-{slug(name)}"
+    return (f'<g class="title"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="10" fill="#ffffff"/>'
+            f'<clipPath id="{clip}"><rect x="{x + pad}" y="{y + pad}" width="{inner}" height="{inner}" rx="7"/></clipPath>'
+            f'<image x="{x + pad}" y="{y + pad}" width="{inner}" height="{inner}" clip-path="url(#{clip})" '
+            f'href="data:image/png;base64,{data}"/></g>')
 
 
 def card(name, desc, w=W, role=None):
@@ -72,8 +76,8 @@ def card(name, desc, w=W, role=None):
         tag = (f'<rect class="role" x="{w - 22 - tw:.1f}" y="22" width="{tw:.1f}" height="24" rx="12" '
                f'fill="#1f6feb" fill-opacity="0.15" stroke="#1f6feb" stroke-opacity="0.5"/>'
                f'<text class="role" x="{w - 22 - tw / 2:.1f}" y="38.5" text-anchor="middle" fill="#79c0ff">{escape(role)}</text>')
-    mark = logo(name, 22, (H - 36) / 2, 36)
-    tx = 72 if mark else 22
+    mark = logo(name, 22, (H - 44) / 2, 44)
+    tx = 80 if mark else 22
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{H}" viewBox="0 0 {w} {H}">
 <style>
 text{{font-family:{SANS}}}
