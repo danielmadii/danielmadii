@@ -18,11 +18,10 @@
 
 ---
 
-### Hala AI
+### Currently
 
-AI agents for **support**, **lead qualification**, **bookings**, and **customer communication** — deployed across chat, voice, and operational workflows.
-
-> Replacing manual ops with systems that actually work at scale.
+- Working on [**Hala AI**](https://www.tryhala.ai): AI agents that answer business calls, WhatsApp, Instagram and website chats in Arabic dialects, English and French
+- Building open source tools for LLM agent security and right-to-left interfaces
 
 ---
 
