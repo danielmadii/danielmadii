@@ -35,7 +35,6 @@ AI agents for **support**, **lead qualification**, **bookings**, and **customer 
 </p>
 <!-- projects:end -->
 
-Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Contributions welcome, especially attack suites in your language: see the [good first issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+repo%3Adanielmadii%2FAgentSecBench+repo%3Adanielmadii%2Ftailwind-rtl-lint).
 
 ---
 
