@@ -28,10 +28,10 @@ AI agents for **support**, **lead qualification**, **bookings**, and **customer 
 
 ### Open source
 
-| Project | What it does |
-|---|---|
-| [**AgentSecBench**](https://github.com/danielmadii/AgentSecBench) | Adversarial security benchmark for LLM agents. Runs 53 prompt injection, jailbreak, tool abuse and data exfiltration attacks against any model or HTTP endpoint, plus native Arabic suites covering Gulf, Levantine and Egyptian dialects and Arabizi. Scores the replies and gates CI with SARIF code scanning alerts. [Sample report](https://danielmadii.github.io/AgentSecBench/sample-report.html) |
-| [**tailwind-rtl-lint**](https://github.com/danielmadii/tailwind-rtl-lint) | Finds and fixes right-to-left layout bugs: physical Tailwind classes (`ml-4` → `ms-4`), physical CSS, and missing or untranslated Arabic, Hebrew and Persian locale keys. CLI and ESLint plugin, with `--fix` and GitHub annotations. |
+<p align="center">
+  <a href="https://github.com/danielmadii/AgentSecBench"><img src="./profile/agentsecbench.svg" width="49%" alt="AgentSecBench: security benchmark for LLM agents. Running npx agentsecbench run --agent mock-medium prints a defense score of 54.2/100 with a per-category table." /></a>
+  <a href="https://github.com/danielmadii/tailwind-rtl-lint"><img src="./profile/tailwind-rtl-lint.svg" width="49%" alt="tailwind-rtl-lint: finds and fixes RTL layout bugs. Running npx tailwind-rtl-lint src reports ml-4 to ms-4 and four similar fixes, then --fix fixes all five." /></a>
+</p>
 
 Both are TypeScript with no runtime dependencies, tested on Node 22 and 24. Contributions welcome, especially attack suites in your language: see the [good first issues](https://github.com/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+repo%3Adanielmadii%2FAgentSecBench+repo%3Adanielmadii%2Ftailwind-rtl-lint).
 
