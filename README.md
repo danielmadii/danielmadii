@@ -19,7 +19,7 @@
 <!-- ventures:start -->
 <p>
   <a href="https://www.metaempires.com"><img src="./profile/cards/metaempires-4abc0f48.svg" width="98.5%" alt="MetaEmpires: AI products and business systems: automation, sales and order management, websites and apps" /></a>
-  <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai-c36a03e7.svg" width="98.5%" alt="Hala AI: AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
+  <a href="https://www.tryhala.ai"><img src="./profile/cards/hala-ai-fc2fb040.svg" width="98.5%" alt="Hala AI: AI agents that answer business calls, WhatsApp, Instagram and web chats in Arabic, English and French" /></a>
   <a href="https://venture-index-woad.vercel.app"><img src="./profile/cards/ventureindex-47d215be.svg" width="98.5%" alt="VentureIndex: The index of internet businesses: verified revenue, growth, rankings and benchmarks" /></a>
 </p>
 <!-- ventures:end -->
