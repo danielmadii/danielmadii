@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=40&desc=AI%20engineer%20%C2%B7%20security%20research&descAlignY=62&descSize=16&fontSize=52" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:0d1f3c,100:111827&text=Daniel%20Madi&fontColor=e2e8f0&fontAlignY=40&desc=AI%20Engineer%20-%20Cybersecurity%20Researcher%20-%20Open%20Source%20Contributor&descAlignY=62&descSize=16&fontSize=52" width="100%" />
 
 <br/>
 
